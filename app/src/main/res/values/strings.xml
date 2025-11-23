@@ -1,0 +1,69 @@
+<resources>
+
+
+    <!-- strings de la pagina principal
+    -->
+
+    <string name="app_name">Billete</string>
+    <string name="slogan">Economía a tu mano!!</string>
+    <string name="mi_presupuesto">Mi presupuesto</string>
+    <string name="cuanto_gastado">Cuánto me he gastado</string>
+    <string name="cuanto_ingresado">Cuánto me ha ingresado</string>
+    <string name="valor_inicial">COP 0</string>
+    <string name="historialdegastos">historial de gastos</string>
+    <string name="NuevoRegistro">Nuevo registro</string>
+    <string name="Cerrarsesion">Cerrar Sesión</string>
+
+
+    <!-- strings de la pagina de selección
+   -->
+    <string name="elbillete">El billete</string>
+    <string name="me_lo_acabe_de_ganar">Me lo acabe de ganar</string>
+    <string name="me_lo_acabe_de_gastar">Me lo acabe de gastar</string>
+    <string name="Volver_inicio">Volver al inicio</string>
+
+    <!-- strings de la pagina ganarlo
+   -->
+
+    <string name="cantidad">Cantidad</string>
+    <string name="categoria">Categoria</string>
+    <string name="nota">Nota</string>
+    <string name="quetantomecosto">Que tanto me Costo Ganarlo?</string>
+
+    <string name="volver">Volver</string>
+    <string name="ingrese_cantidad">Ej: 120000</string>
+    <string name="ingrese_nota">Escribe una nota…</string>
+    <string name="Resgistraringreso">Resgistrar ingreso</string>
+
+    <string-array name="categorias_basicas">
+    <item>Salario</item>
+    <item>Primas</item>
+    <item>Bonos</item>
+    <item>Extras</item>
+    </string-array>
+
+    <!-- strings de gastos
+   -->
+
+    <string name="Resgistrargastos">Resgistrar Gastos</string>
+    <string-array name="categorias_gasto">
+        <item>Alimentacion</item>
+        <item>Servicios</item>
+        <item>Deudas</item>
+        <item>Otro</item>
+    </string-array>
+    <string name="TomarFoto">Tomar Foto</string>
+    <string name="misgastoshansido">Mis gastos han sido</string>
+    <string name="misingresos_han_sido">Mis ingresos han sido</string>
+
+
+
+</resources>
+
+    <!--
+     Autor: Johan Henriquez
+     Descripción: strings de la app estos se usan aqui para que sea mas facil traducir la
+     aplicacion a otros idiomas
+     Octubre 2025
+     UnAD
+    -->
